@@ -1,0 +1,20 @@
+{
+  // 让 basedpyright/pyright 使用项目虚拟环境与项目根, 消除 import 解析噪音
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": ["."],
+  "include": ["checkbill", "scripts", "tests"],
+  "exclude": ["web", "data", "**/__pycache__"],
+  "reportMissingImports": "warning",
+  "reportImplicitRelativeImport": "none",
+  "reportUnknownVariableType": "none",
+  "reportUnknownMemberType": "none",
+  "reportUnknownParameterType": "none",
+  "reportUnknownArgumentType": "none",
+  "reportMissingTypeArgument": "none",
+  "reportUntypedFunctionDecorator": "none",
+  "reportCallInDefaultInitializer": "none",
+  "reportImplicitStringConcatenation": "none",
+  "reportUnusedCallResult": "none",
+  "reportAny": "none"
+}

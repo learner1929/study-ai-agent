@@ -1,0 +1,14 @@
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+pydantic>=2.9
+pydantic-settings>=2.6
+fastapi>=0.115
+uvicorn[standard]>=0.32
+
+# M3 归因 Agent
+langgraph>=1.2
+langgraph-checkpoint-postgres>=3.2
+openai>=2.0
+
+# 开发/测试
+pytest>=8
